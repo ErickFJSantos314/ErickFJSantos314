@@ -42,4 +42,4 @@ Acompanhe meu histórico contínuo de certificações, especializações e valid
 
 ### 📫 Conecte-se Comigo
 Aberto a desafios de engenharia em escala, discussões sobre arquiteturas de IA e inovação:
-* **LinkedIn:** [Erick Francisco](https://www.linkedin.com/in/erick-francisco/)
+* **LinkedIn:** [Erick Francisco](https://www.linkedin.com/in/erick-francisco-28a756274)
